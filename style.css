@@ -1,0 +1,58 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: url(../img/imagem-fundo.jpg);
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.pai {
+    background-color: #4b5c49;
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+    width: 350px;
+}
+
+h2 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+p {
+    color: white;
+    margin: 10px 0;
+}
+
+input {
+    width: 90%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 4px;
+    outline: none;
+}
+
+button {
+    background-color: #f1c21a;
+    border: none;
+    padding: 8px 15px;
+    width: 95%;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    
+}
+
+button:hover {
+    background-color: #f1c21a;
+}
+
+.logo {
+    margin-top: 20px;
+    width: 200px;
+}
